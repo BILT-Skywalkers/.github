@@ -8,7 +8,7 @@ The live site is [pod-building-carts.netlify.app](https://pod-building-carts.net
 
 ## Demo
 
-[Watch the demo](pod-demo.mp4) (4 minutes, recorded on localhost).
+[Watch the demo](pod-demo.mp4)
 
 ## How it fits together
 
