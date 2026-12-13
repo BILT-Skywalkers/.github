@@ -1,6 +1,8 @@
 # Pod
 
-Neighbors in a Bilt building shop on their own, then join one building cart. A small order can clear the delivery minimum. Each person pays only their share, and Pod places one order for the building.
+If you order groceries for yourself, the fees are the expensive part. Oat milk, bananas, a dozen eggs, and coffee come to $22.46. The small-order fee and delivery bring that bag to $30.45. A neighbor in the same building can be placing the same kind of order, for the same store, and paying those fees again, because you each checked out alone.
+
+You already live in that building. When the building uses Bilt, Pod reads the building and the unit from the lease. You pick your own groceries, then add them to a cart the building has open, or you open one and leave it up for a couple of hours. Once the cart passes $35, one delivery covers it. You pay for your own groceries and $2 toward that delivery. Pod places a single order. People sharing the cart can see the total. They can't see your name, your unit, or what you bought, and you can't see theirs. Whop holds your card until the cart goes ahead. If it never fills, the hold is released.
 
 The live site is [pod-building-carts.netlify.app](https://pod-building-carts.netlify.app). Payments run in Whop's sandbox, so no real money moves. Built for the Bilt hackathon in December 2026.
 
